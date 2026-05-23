@@ -1,0 +1,33 @@
+.student-box{
+    width: 300px;
+    background-color: white;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+.student-box img{
+    border-radius: 10px;
+}
+
+.student-box p{
+    font-size: 18px;
+}
+
+.student-box button{
+    background-color: #2d89ef;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.student-box input{
+    width: 90%;
+    padding: 8px;
+    margin-top: 15px;
+}

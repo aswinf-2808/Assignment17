@@ -1,18 +1,19 @@
-<h2>Student Details</h2>
+<div class="student-box">
 
-<p>Name: {{ name }}</p>
-<p>Age: {{ age }}</p>
+    <h2>Student Details</h2>
 
-<img [src]="imageUrl" width="150">
+    <img [src]="imageUrl" width="150">
 
-<br><br>
+    <p>Name : {{ name }}</p>
 
-<button (click)="showMessage()">Click Me</button>
+    <p>Age : {{ age }}</p>
 
-<p>{{ message }}</p>
+    <button (click)="showMessage()">Click Me</button>
 
-<br>
+    <p>{{ message }}</p>
 
-<input type="text" [(ngModel)]="name">
+    <input type="text" [(ngModel)]="name">
 
-<p>Updated Name: {{ name }}</p>
+    <p>Updated Name : {{ name }}</p>
+
+</div>
